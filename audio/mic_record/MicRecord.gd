@@ -8,8 +8,8 @@ var mix_rate := 44100  # This is the default mix rate on recordings.
 var format := AudioStreamWAV.FORMAT_16_BITS  # This is the default format on recordings.
 
 # Vapi configuration - replace with your actual values
-var vapi_api_key := "7776c1d9-9282-4bf3-b2a1-dd0a7b85d214"
-var vapi_assistant_id := "8b7a5d45-04ca-414e-912b-2ab35bcc315f"
+var vapi_api_key := "YOUR_API_KEY"
+var vapi_assistant_id := "YOUR_ASSISTANT_ID"
 var http_request: HTTPRequest
 var websocket: WebSocketPeer
 var websocket_url: String = ""
